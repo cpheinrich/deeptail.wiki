@@ -1,2 +1,2 @@
-- [] Try increasing resolution of images
+- [ ] Try increasing resolution of images
 - []

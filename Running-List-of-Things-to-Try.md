@@ -4,3 +4,4 @@
 - Look at what the network is learning to see if some insight can be had
 - Try unfreezing more/fewer layers of convolutional base
 - Try training for more epochs
+- Try a non-CNN approach (e.g. HOG, random forests)

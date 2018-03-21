@@ -5,3 +5,4 @@
 - Try unfreezing more/fewer layers of convolutional base
 - Try training for more epochs
 - Try a non-CNN approach (e.g. HOG, random forests)
+- When we're ready to run on test data, make sure to roll all validation data back into train data

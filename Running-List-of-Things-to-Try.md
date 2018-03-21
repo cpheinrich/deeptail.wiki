@@ -1,6 +1,7 @@
 - Try increasing resolution of images
 - Try adjusting parameters in the classifier (e.g. add more layers, add/remove nodes in hidden layers
 - Adjust data augmentation settings
+- Segment the whale's tail from the background/sky as a first preprocessing step 
 - Look at what the network is learning to see if some insight can be had
 - Try unfreezing more/fewer layers of convolutional base
 - Try training for more epochs

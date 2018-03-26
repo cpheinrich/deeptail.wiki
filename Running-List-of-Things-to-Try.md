@@ -1,4 +1,4 @@
-- Alex should 
+- Alex should send Chris some astrophysics papers
 - Try increasing resolution of images
 - Try a non-CNN approach (e.g. HOG, random forests)
 - Try adjusting parameters in the classifier (e.g. add more layers, add/remove nodes in hidden layers)
